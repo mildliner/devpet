@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "petName": "스모크",
+  "scripts": {
+    "test": "test",
+    "lint": "lint"
+  },
+  "timeoutMs": 120000
+}
